@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>آدم | مصمم مواقع إلكترونية</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Cursor personnalisé -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Particules de fond -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">ADAM</span>
+      <span class="logo-dot"></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+      <li><a href="#about" class="nav-link">من أنا</a></li>
+      <li><a href="#services" class="nav-link">خدماتي</a></li>
+      <li><a href="#contact" class="nav-link">تواصل</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">مرحباً، أنا</p>
+      <h1 class="hero-name">
+        <span class="char" style="--i:1">آ</span>
+        <span class="char" style="--i:2">د</span>
+        <span class="char" style="--i:3">م</span>
+      </h1>
+      <div class="hero-tagline">
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">أصنع تجارب رقمية تترك أثراً — مواقع سريعة، جميلة، وذكية.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">ابدأ مشروعك الآن</a>
+        <a href="#services" class="btn-ghost">اكتشف خدماتي</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="floating-card card1">
+        <span class="card-icon">🎨</span>
+        <span>UI Design</span>
+      </div>
+      <div class="floating-card card2">
+        <span class="card-icon">⚡</span>
+        <span>Fast Sites</span>
+      </div>
+      <div class="floating-card card3">
+        <span class="card-icon">📱</span>
+        <span>Responsive</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>مرر للأسفل</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="section-label">// من أنا</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">مصمم يبني <span class="highlight">تجارب</span><br/>لا مجرد صفحات</h2>
+          <p class="about-desc">
+            أنا آدم، مصمم ومطور مواقع إلكترونية شغوف بالتفاصيل. أجمع بين الجماليات العصرية والأداء التقني لأبني مواقع تُبهر الزوار وتُحقق أهداف أصحابها.
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-num" data-target="50">0</span><span>+</span>
+              <span class="stat-label">مشروع</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span><span>+</span>
+              <span class="stat-label">سنوات خبرة</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span><span>%</span>
+              <span class="stat-label">رضا العملاء</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-tag">HTML & CSS</div>
+          <div class="skill-tag">JavaScript</div>
+          <div class="skill-tag">React</div>
+          <div class="skill-tag">UI/UX Design</div>
+          <div class="skill-tag">Responsive</div>
+          <div class="skill-tag">WordPress</div>
+          <div class="skill-tag">SEO</div>
+          <div class="skill-tag">Performance</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-container">
+      <div class="section-label">// خدماتي</div>
+      <h2 class="section-title centered">ماذا أقدم لك؟</h2>
+      <div class="services-grid">
+        <div class="service-card" data-index="01">
+          <div class="service-icon">🖥️</div>
+          <h3>تصميم المواقع</h3>
+          <p>تصميم احترافي وعصري يعكس هوية علامتك التجارية ويجذب زوارك.</p>
+        </div>
+        <div class="service-card" data-index="02">
+          <div class="service-icon">📱</div>
+          <h3>تصميم متجاوب</h3>
+          <p>موقعك يبدو مثالياً على كل الأجهزة — هاتف، تابلت، أو حاسوب.</p>
+        </div>
+        <div class="service-card" data-index="03">
+          <div class="service-icon">⚡</div>
+          <h3>أداء فائق</h3>
+          <p>مواقع سريعة التحميل، محسّنة لمحركات البحث، وخفيفة الحجم.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-label">// تواصل معي</div>
+      <h2 class="section-title centered">لنبني شيئاً <span class="highlight">رائعاً</span> معاً</h2>
+      <div class="contact-grid">
+        <a href="tel:0676876014" class="contact-card">
+          <div class="contact-icon">📞</div>
+          <span class="contact-label">الهاتف</span>
+          <span class="contact-value" dir="ltr">0676876014</span>
+        </a>
+        <a href="mailto:laabadam199@gmail.com" class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <span class="contact-label">البريد الإلكتروني</span>
+          <span class="contact-value">laabadam199@gmail.com</span>
+        </a>
+        <div class="contact-card">
+          <div class="contact-icon">⏱️</div>
+          <span class="contact-label">وقت الرد</span>
+          <span class="contact-value">خلال 24 ساعة</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">ADAM<span class="logo-dot"></span></span>
+      <p>© 2025 آدم — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
